@@ -1,0 +1,8 @@
+services:
+  web:
+    image: nginx:alpine
+    container_name: khmer-tts-demo
+    ports:
+      - "127.0.0.1:7860:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
